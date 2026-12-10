@@ -33,7 +33,7 @@ A terminal app for archiving a stack of floppy disks to your hard drive, one dis
 ## Installation
 
 ```bash
-git clone https://github.com/<you>/FloppyArchiver.git
+git clone https://github.com/ItzKeFan/FloppyArchiver.git
 cd FloppyArchiver
 pip install .
 ```
@@ -143,6 +143,10 @@ floppy_archiver/
 ├── theme.py        colors, logo and status marks
 └── files.py        file-size formatting and filesystem helpers
 ```
+
+## License
+
+Released under the [MIT License](LICENSE).
 
 ## Contributing
 

@@ -1,5 +1,5 @@
 [build-system]
-requires = ["setuptools>=61"]
+requires = ["setuptools>=77"]
 build-backend = "setuptools.build_meta"
 
 [project]
@@ -7,6 +7,8 @@ name = "floppy-archiver"
 version = "1.0.0"
 description = "Terminal app for archiving a stack of floppy disks."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.10"
 keywords = ["floppy", "archive", "backup", "retro", "terminal"]
 classifiers = [
@@ -15,6 +17,10 @@ classifiers = [
     "Programming Language :: Python :: 3",
     "Topic :: System :: Archiving",
 ]
+
+[project.urls]
+Homepage = "https://github.com/ItzKeFan/FloppyArchiver"
+Issues = "https://github.com/ItzKeFan/FloppyArchiver/issues"
 
 [project.scripts]
 floppy-archiver = "floppy_archiver.cli:main"
