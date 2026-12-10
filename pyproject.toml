@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "floppy-archiver"
+version = "1.0.0"
+description = "Terminal app for archiving a stack of floppy disks."
+readme = "README.md"
+requires-python = ">=3.10"
+keywords = ["floppy", "archive", "backup", "retro", "terminal"]
+classifiers = [
+    "Environment :: Console",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Topic :: System :: Archiving",
+]
+
+[project.scripts]
+floppy-archiver = "floppy_archiver.cli:main"
+
+[tool.setuptools]
+packages = ["floppy_archiver"]
